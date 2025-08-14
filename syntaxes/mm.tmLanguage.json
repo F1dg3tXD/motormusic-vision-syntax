@@ -7,6 +7,21 @@
 		},
 		{
 			"include": "#strings"
+		},
+		{
+			"include": "#comments"
+		},
+		{
+			"include": "#numbers"
+		},
+		{
+			"include": "#tensionMarkers"
+		},
+		{
+			"include": "#syllables"
+		},
+		{
+			"include": "#silence"
 		}
 	],
 	"repository": {
@@ -24,6 +39,55 @@
 				{
 					"name": "constant.character.escape.mm",
 					"match": "\\\\."
+				}
+			]
+		},
+		"comments": {
+			"patterns": [
+				{
+					"match": "//.*$",
+					"name": "comment.line.double-slash.motormusic"
+				},
+				{
+					"begin": "/\\*",
+					"end": "\\*/",
+					"name": "comment.block.motormusic"
+				}
+			]
+		},
+		"numbers": {
+			"patterns": [
+				{
+					"match": "\\b\\d+(\\.\\d+)?",
+					"name": "constant.numeric.motormusic"
+				}
+			]
+		},
+		"tensionMarkers": {
+			"patterns": [
+				{
+					"match": "\\.",
+					"name": "keyword.control.resolution.motormusic"
+				},
+				{
+					"match": "\\^",
+					"name": "keyword.control.tension.motormusic"
+				}
+			]
+		},
+		"syllables": {
+			"patterns": [
+				{
+					"match": "[a-zA-Z]+",
+					"name": "string.unquoted.syllable.motormusic"
+				}
+			]
+		},
+		"silence": {
+			"patterns": [
+				{
+					"match": "_",
+					"name": "constant.language.silence.motormusic"
 				}
 			]
 		}
