@@ -15,13 +15,19 @@
 			"include": "#numbers"
 		},
 		{
-			"include": "#tensionMarkers"
-		},
-		{
 			"include": "#syllables"
 		},
 		{
+			"include": "#markers"
+		},
+		{
+			"include": "#brackets"
+		},
+		{
 			"include": "#silence"
+		},
+		{
+			"include": "#unrecognized"
 		}
 	],
 	"repository": {
@@ -46,40 +52,48 @@
 			"patterns": [
 				{
 					"match": "//.*$",
-					"name": "comment.line.double-slash.motormusic"
+					"name": "comment.line.double-slash.mm"
 				},
 				{
 					"begin": "/\\*",
 					"end": "\\*/",
-					"name": "comment.block.motormusic"
+					"name": "comment.block.mm"
 				}
 			]
 		},
 		"numbers": {
 			"patterns": [
 				{
-					"match": "\\b\\d+(\\.\\d+)?",
-					"name": "constant.numeric.motormusic"
-				}
-			]
-		},
-		"tensionMarkers": {
-			"patterns": [
-				{
-					"match": "\\.",
-					"name": "keyword.control.resolution.motormusic"
-				},
-				{
-					"match": "\\^",
-					"name": "keyword.control.tension.motormusic"
+					"match": "\\b(?:[0-9]+(?:\\.[0-9]+)?|\\.[0-9]+)\\b",
+					"name": "constant.numeric.mm"
 				}
 			]
 		},
 		"syllables": {
 			"patterns": [
 				{
-					"match": "[a-zA-Z]+",
-					"name": "string.unquoted.syllable.motormusic"
+					"match": "(?:[qtplkjgfdszxcvbnmhrw]+[aeiuyo]*[qtplkjgfdszxcvbnmhrw]*|[aeiuyo]+[qtplkjgfdszxcvbnmhrw]*)",
+					"name": "string.unquoted.syllable.mm"
+				}
+			]
+		},
+		"markers": {
+			"patterns": [
+				{
+					"match": "\\.",
+					"name": "keyword.control.resolution.mm"
+				},
+				{
+					"match": "\\^",
+					"name": "keyword.control.tension.mm"
+				}
+			]
+		},
+		"brackets": {
+			"patterns": [
+				{
+					"match": "[\\{\\}\\(\\)\\[\\]\\<\\>]",
+					"name": "punctuation.section.brackets.mm"
 				}
 			]
 		},
@@ -87,7 +101,15 @@
 			"patterns": [
 				{
 					"match": "_",
-					"name": "constant.language.silence.motormusic"
+					"name": "constant.language.silence.mm"
+				}
+			]
+		},
+		"unrecognized": {
+			"patterns": [
+				{
+					"match": ".",
+					"name": "invalid.illegal.unrecognized.mm"
 				}
 			]
 		}
