@@ -33,17 +33,17 @@
 	"repository": {
 		"keywords": {
 			"patterns": [{
-				"name": "keyword.control.mm",
+				"name": "keyword.control.music",
 				"match": "\\b(if|while|for|return)\\b"
 			}]
 		},
 		"strings": {
-			"name": "string.quoted.double.mm",
+			"name": "string.quoted.double.music",
 			"begin": "\"",
 			"end": "\"",
 			"patterns": [
 				{
-					"name": "constant.character.escape.mm",
+					"name": "constant.character.escape.music",
 					"match": "\\\\."
 				}
 			]
@@ -52,12 +52,12 @@
 			"patterns": [
 				{
 					"match": "//.*$",
-					"name": "comment.line.double-slash.mm"
+					"name": "comment.line.double-slash.music"
 				},
 				{
 					"begin": "/\\*",
 					"end": "\\*/",
-					"name": "comment.block.mm"
+					"name": "comment.block.music"
 				}
 			]
 		},
@@ -65,7 +65,7 @@
 			"patterns": [
 				{
 					"match": "\\b(?:[0-9]+(?:\\.[0-9]+)?|\\.[0-9]+)\\b",
-					"name": "constant.numeric.mm"
+					"name": "constant.numeric.music"
 				}
 			]
 		},
@@ -73,7 +73,7 @@
 			"patterns": [
 				{
 					"match": "(?:[qtplkjgfdszxcvbnmhrw]+[aeiuyo]*[qtplkjgfdszxcvbnmhrw]*|[aeiuyo]+[qtplkjgfdszxcvbnmhrw]*)",
-					"name": "string.unquoted.syllable.mm"
+					"name": "string.unquoted.syllable.music"
 				}
 			]
 		},
@@ -81,11 +81,11 @@
 			"patterns": [
 				{
 					"match": "\\.",
-					"name": "keyword.control.resolution.mm"
+					"name": "keyword.control.resolution.music"
 				},
 				{
 					"match": "\\^",
-					"name": "keyword.control.tension.mm"
+					"name": "keyword.control.tension.music"
 				}
 			]
 		},
@@ -93,7 +93,7 @@
 			"patterns": [
 				{
 					"match": "[\\{\\}\\(\\)\\[\\]\\<\\>]",
-					"name": "punctuation.section.brackets.mm"
+					"name": "punctuation.section.brackets.music"
 				}
 			]
 		},
@@ -101,7 +101,7 @@
 			"patterns": [
 				{
 					"match": "_",
-					"name": "constant.language.silence.mm"
+					"name": "constant.language.silence.music"
 				}
 			]
 		},
@@ -109,10 +109,10 @@
 			"patterns": [
 				{
 					"match": ".",
-					"name": "invalid.illegal.unrecognized.mm"
+					"name": "invalid.illegal.unrecognized.music"
 				}
 			]
 		}
 	},
-	"scopeName": "source.mm"
+	"scopeName": "source.music"
 }

@@ -1,7 +1,7 @@
 {
   "name": "motormusic-vision-syntax",
   "displayName": "MotorMusic Vision Syntax",
-  "description": "Add language support for MotorMusic as .mm files.",
+  "description": "Add language support for MotorMusic as .music files.",
   "version": "0.0.1",
   "engines": {
     "vscode": "^1.103.0"
@@ -11,15 +11,15 @@
   ],
   "contributes": {
     "languages": [{
-      "id": "mm",
-      "aliases": ["MotorMusic", "mm"],
-      "extensions": [".mm"],
+      "id": "music",
+      "aliases": ["MotorMusic", "music"],
+      "extensions": [".music"],
       "configuration": "./language-configuration.json"
     }],
     "grammars": [{
-      "language": "mm",
-      "scopeName": "source.mm",
-      "path": "./syntaxes/mm.tmLanguage.json"
+      "language": "music",
+      "scopeName": "source.music",
+      "path": "./syntaxes/music.tmLanguage.json"
     }]
   }
 }
