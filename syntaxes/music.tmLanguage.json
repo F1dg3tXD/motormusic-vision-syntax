@@ -18,6 +18,9 @@
 			"include": "#syllables"
 		},
 		{
+			"include": "#pitches"
+		},
+		{
 			"include": "#markers"
 		},
 		{
@@ -28,6 +31,9 @@
 		},
 		{
 			"include": "#unrecognized"
+		},
+		{
+			"include": "#pitchspec"
 		}
 	],
 	"repository": {
@@ -110,6 +116,26 @@
 				{
 					"match": ".",
 					"name": "invalid.illegal.unrecognized.music"
+				}
+			]
+		},
+		"pitchspec": {
+			"patterns": [
+				{
+					"match": "\\bPITCH_SPECIFICATION\\b",
+					"name": "keyword.declaration.pit.music"
+				},
+				{
+					"match": "\\bTwelveTET(?=\\()",
+					"name": "support.function.pit.music"
+				}
+			]
+		},
+		"pitches": {
+			"patterns": [
+				{
+					"match": "\\b[A-G](#|b)?[0-8]?\\b",
+					"name": "constant.numeric.pitch.music"
 				}
 			]
 		}

@@ -1,0 +1,24 @@
+{
+    "pitspec": {
+        "prefix": "pit",
+        "body": [
+            "PITCH_SPECIFICATION: ()"
+        ],
+        "description": "Insert a pitspec block"
+    },
+    "note_autocorrect": {
+        "prefix": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e",
+            "f",
+            "g"
+        ],
+        "body": [
+            "${TM_SELECTED_TEXT/^([a-g])$/${1:/upcase}4/}"
+        ],
+        "description": "Auto-capitalize note letters (default octave 4)"
+    }
+}

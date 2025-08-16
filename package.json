@@ -2,7 +2,7 @@
   "name": "motormusic-vision-syntax",
   "displayName": "MotorMusic Vision Syntax",
   "description": "Add language support for MotorMusic as .music files.",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "engines": {
     "vscode": "^1.103.0"
   },
@@ -10,16 +10,44 @@
     "Programming Languages"
   ],
   "contributes": {
-    "languages": [{
-      "id": "music",
-      "aliases": ["MotorMusic", "music"],
-      "extensions": [".music"],
-      "configuration": "./language-configuration.json"
-    }],
-    "grammars": [{
-      "language": "music",
-      "scopeName": "source.music",
-      "path": "./syntaxes/music.tmLanguage.json"
-    }]
+    "languages": [
+      {
+        "id": "music",
+        "aliases": [
+          "MotorMusic",
+          "music"
+        ],
+        "extensions": [
+          ".music"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "music",
+        "scopeName": "source.music",
+        "path": "./syntaxes/music.tmLanguage.json"
+      }
+    ],
+    "commands": [],
+    "keybindings": [],
+    "snippets": [
+      {
+        "language": "music",
+        "path": "./snippets/music.json"
+      }
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "@types/vscode": "^1.103.0"
+  },
+  "activationEvents": [
+    "onLanguage:music"
+  ],
+  "main": "./out/extension.js",
+  "dependencies": {
+    "typescript": "^5.9.2"
   }
 }
